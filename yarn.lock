@@ -4081,12 +4081,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-onboarding@npm:^10.6.1":
-  version: 10.6.1
-  resolution: "@storybook/addon-onboarding@npm:10.6.1"
+"@storybook/addon-onboarding@npm:^11.0.2":
+  version: 11.0.2
+  resolution: "@storybook/addon-onboarding@npm:11.0.2"
   peerDependencies:
-    storybook: ^10.6.1
-  checksum: 0dcc5ab2c246eb207f20e9223f73557827f16fc3530597f27420c4e03f9c95e527d0aa744e0c9c9717f4cc9ef376ef7b3eacce74b093b7b513c253c6b6aaf66f
+    storybook: ^11.0.2
+  checksum: 0b3a3cdf1e858de549709645c5b194347378659a7c58774ed788611e2fcc78a247f8a6cfa6f3fd4e538745a3f9409dec898d592f5775dfb56b74333fbd628bf3
   languageName: node
   linkType: hard
 
@@ -9757,7 +9757,7 @@ __metadata:
     "@sanity/client": "npm:^8.9.0"
     "@storybook/addon-docs": "npm:^10.6.6"
     "@storybook/addon-links": "npm:^10.6.7"
-    "@storybook/addon-onboarding": "npm:^10.6.1"
+    "@storybook/addon-onboarding": "npm:^11.0.2"
     "@storybook/nextjs": "npm:^10.6.0"
     "@storybook/react": "npm:^10.6.7"
     "@tailwindcss/postcss": "npm:^4.3.5"

@@ -60,7 +60,7 @@
     "prettier": "3.10.1",
     "storybook": "^10.6.5",
     "tailwindcss": "^4.3.3",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "packageManager": "yarn@4.0.2",
   "resolutions": {
